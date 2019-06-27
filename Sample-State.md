@@ -66,13 +66,13 @@
                 id: 1,
                 guestId: 2,
                 bookingId: 2,
-                comment: 'one of the worst experiences because the grounds were really muddy, hard to pitch a tent'
+                body: 'one of the worst experiences because the grounds were really muddy, hard to pitch a tent'
             },
             3: {
                 id: 3,
                 guestId: 1,
                 bookingId: 5,
-                comment: 'beautiful but plan on booking ahead of time because it gets busy; wish we could stay longer'
+                body: 'beautiful but plan on booking ahead of time because it gets busy; wish we could stay longer'
             }
         }
     },
