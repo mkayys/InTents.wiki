@@ -1,4 +1,4 @@
-## Users
+## `users`
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 | `id`             | integer   | not null, primary key     |
@@ -13,7 +13,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Spot
+## `spots`
 | column name    | data type | details                        |
 |----------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
@@ -30,7 +30,7 @@
 * index on `host_id`
 * `availability, default: true`
 
-## Bookings
+## `bookings`
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
@@ -46,13 +46,13 @@
 * `guest_id` references `users`
 * `spot_id` references `spot`
 
-## Reviews
+## `reviews`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
 | `guest_id`  | integer   | not null, foreign key, indexed |
 | `booking_id`| integer   | not null, foreign key, indexed |
-| `comment`   | body      | not null                       |
+| `body`      | text      | not null                       |
 | `created_at`| datatime  | not null                       |
 | `updated_at`| datatime  | not null                       |
 
