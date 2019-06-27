@@ -1,17 +1,17 @@
 ## Users
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| created_at      | datatime  | not null                  |
-| updated_at      | datatime  | not null                  |
+| column name      | data type | details                   |
+|------------------|-----------|---------------------------|
+| `id`             | integer   | not null, primary key     |
+| `username`       | string    | not null, indexed, unique |
+| `email`          | string    | not null, indexed, unique |
+| `password_digest`| string    | not null                  |
+| `session_token`  | string    | not null, indexed, unique |
+| `created_at`     | datatime  | not null                  |
+| `updated_at`     | datatime  | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## Spot
 | column name   | data type | details                        |
@@ -26,8 +26,9 @@
 | created_at    | datatime  | not null                       |
 | updated_at    | datatime  | not null                       |
 
-* host_id references users
-* index on host_id
+* `host_id` references `users`
+* index on `host_id`
+* `availability, default: true`
 
 ## Bookings
 | column name    | data type | details                        |
