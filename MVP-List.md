@@ -18,8 +18,7 @@
 * Users can cancel bookings
 
 ### 5. Spots search (07/10/2019, 1 day)
-* Users can search by locations
-* Users can search for other users
+* Users can search by name of spots, or location
 
 ### 6. Reviews
 * Users can post reviews
