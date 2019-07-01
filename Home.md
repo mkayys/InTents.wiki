@@ -1,1 +1,1 @@
-Welcome to the HipCampClone wiki!
+Welcome to the InTents wiki!
