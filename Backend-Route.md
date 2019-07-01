@@ -13,3 +13,8 @@
 * `DELETE/api/session` - log out
 
 `spots`
+* `GET/api/spots`
+* `GET/api/spots/:id` - returns a spot
+* `POST/api/spots - creates a spot
+* `PATCH/api/spots/:id - edits a spot
+* `DELETE/api/spots/:id - removes a spot
