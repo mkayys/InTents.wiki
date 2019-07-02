@@ -63,7 +63,7 @@
 | `num_guests`    | integer   | not null                       |
 
 * `guest_id` references `users`
-* `spot_id` references `spot`
+* `spot_id` references `spots`
 * `belongs_to` user
 * `belongs_to` spot
 
@@ -90,14 +90,14 @@
 | `climbing`         | boolean   | not null, default: false       |
 | `wildlife_watching`| boolean   | not null, default: false       |
 
-
 ## `spot_activities`
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
-| ``             | boolean   | not null, default: false       |
-| `hiking`           | boolean   | not null, default: false       |
-| `horseback_riding` | boolean   | not null, default: false       |
-| `climbing`         | boolean   | not null, default: false       |
-| `wildlife_watching`| boolean   | not null, default: false       |
+| `spot_id`          | integer   | not null, foreign key, indexed |
+| `activity_id`      | integer   | not null, foreign key, indexed |
 
+* `spot_id` references `spots`
+* `activity_id` references `activities`
+* `belongs_to` spot
+* `belongs_to` activity
