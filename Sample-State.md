@@ -5,14 +5,12 @@
             1: {
                 id: 1,
                 username: 'twinpeaks',
-                email: 'best_pod@aa.io',
-                reviewsIds: [3]
+                email: 'best_pod@aa.io'
             },
             2: {
                 id: 2,
                 username: 'mbenzel',
-                email: 'benzel@hb.com',
-                reviewsIds: [1, 4]
+                email: 'benzel@hb.com'
             }
         },
         spots: {
@@ -48,7 +46,6 @@
                 checkInDate: 2019-03-04,
                 checkOutDate: 2019-03-10,
                 spotId: 12,
-                price: 80,
                 numGuests: 5
             },
             5: {
@@ -57,7 +54,6 @@
                 checkInDate: 2019-06-20,
                 checkOutDate: 2019-06-21,
                 spotId: 7,
-                price: 87,
                 numGuests: 2
             }
         },
@@ -75,6 +71,9 @@
                 body: 'beautiful but plan on booking ahead of time because it gets busy; wish we could stay longer'
             }
         }
+    },
+    ui: {
+        loaded: true
     },
     errors: {
         login: ['Incorrect username/password'],
