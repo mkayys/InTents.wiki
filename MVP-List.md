@@ -1,5 +1,7 @@
 # MVP List
 
+InTents, a HipCamp clone, is an application that allows users to host and/or book spots as well as write reviews, specifically for camping.
+
 ### 1. Hosting on Heroku (07/02/2019)
 
 ### 2. New account creation, login, and guest/demo login (07/02/2018, 2 days)
