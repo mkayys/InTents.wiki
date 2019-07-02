@@ -29,5 +29,10 @@
 * `/bookings/new`
   * `BookingForm`
 
+* `/bookings/:bookingId`
+  * `BookingShow`
+
 ---
 
+* `/users/:userId`
+  * `UserShow`
