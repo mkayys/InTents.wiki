@@ -4,25 +4,25 @@
 * `GET/` `StaticPagesController#root`
 
 ## API Endpoints
-`users`
+#### `users`
 * `GET/api/users` - user search and can see their reviews, trips, listed spots
 * `POST/api/users` - sign up
 
-`session`
+#### `session`
 * `POST/api/session` - log in
 * `DELETE/api/session` - log out
 
-`spots`
+#### `spots`
 * `GET/api/spots` - returns all spots
 * `GET/api/spots/:spotId` - returns a spot
 * `DELETE/api/spots/:spotId` - removes a spot
 
-`bookings`
+#### `bookings`
 * `GET/api/bookings` - returns all bookings
 * `POST/api/bookings/:bookingId` - make a booking
 * `DELETE/api/bookings/:bookingId` - cancel a booking
 
-`reviews`
+#### `reviews`
 * `GET/api/reviews` - returns all reviews
 * `POST/api/reviews/:reviewId` - create a review
 * `DELETE/api/reviews/:reviewId` - remove a review
