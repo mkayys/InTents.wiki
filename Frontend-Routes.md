@@ -1,12 +1,5 @@
 # Frontend Routes
 
-components organized as follows:
-
-* `Root`
-  * `App`
-    * `NavBar`
-    * components
-    * `Footer`
 
 * `'/'`
   * `Splash`
@@ -17,8 +10,24 @@ components organized as follows:
 * `/signup`
   * `SessionForm`
 
+---
+
 * `/spots`
   * `SpotIndex`
-    * `
+    * `SpotIndexItem`
 
+* `/spots/new`
+  * `SpotForm`
+
+* `/spots/:spotId`
+  * `SpotShow`
+    * `ReviewIndex`
+      * `ReviewIndexItem`
+
+---
+
+* `/bookings/new`
+  * `BookingForm`
+
+---
 
