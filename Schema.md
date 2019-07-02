@@ -14,6 +14,8 @@
 * `has_many` bookings
 * `has_many` reviews
 
+---
+
 ## `spots`
 | column name         | data type | details                        |
 |---------------------|-----------|--------------------------------|
@@ -52,6 +54,8 @@
 * `has_many` bookings
 * `has_many` reviews
 
+---
+
 ## `bookings`
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
@@ -67,6 +71,8 @@
 * `belongs_to` user
 * `belongs_to` spot
 
+---
+
 ## `reviews`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -80,6 +86,8 @@
 * `belongs_to` user
 * `belongs_to` spot
 
+---
+
 ## `activities`
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
@@ -89,6 +97,8 @@
 | `horseback_riding` | boolean   | not null, default: false       |
 | `climbing`         | boolean   | not null, default: false       |
 | `wildlife_watching`| boolean   | not null, default: false       |
+
+---
 
 ## `spot_activities`
 | column name        | data type | details                        |
