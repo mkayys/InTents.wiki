@@ -13,8 +13,11 @@
 * `DELETE/api/session` - log out
 
 `spots`
-* `GET/api/spots`
-* `GET/api/spots/:id` - returns a spot
-* `POST/api/spots - creates a spot
-* `PATCH/api/spots/:id - edits a spot
-* `DELETE/api/spots/:id - removes a spot
+* `GET/api/spots` - returns all spots
+* `GET/api/spots/:spotId` - returns a spot
+* `DELETE/api/spots/:spotId` - removes a spot
+
+`bookings`
+* `GET/api/bookings` - returns all bookings
+* `POST/api/bookings/:bookingId` - make a booking
+* `DELETE/api/bookings/:bookingId` - cancel a booking
