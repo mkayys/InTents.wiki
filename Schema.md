@@ -53,6 +53,7 @@
 * `belongs_to` user
 * `has_many` bookings
 * `has_many` reviews
+* `has_many` activities
 
 ---
 
@@ -92,11 +93,9 @@
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
-| `biking`           | boolean   | not null, default: false       |
-| `hiking`           | boolean   | not null, default: false       |
-| `horseback_riding` | boolean   | not null, default: false       |
-| `climbing`         | boolean   | not null, default: false       |
-| `wildlife_watching`| boolean   | not null, default: false       |
+| `type`             | string    | not null, default: false       |
+
+* `has_many` spots
 
 ---
 
