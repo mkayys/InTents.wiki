@@ -36,3 +36,6 @@
 
 * `/users/:userId`
   * `UserShow`
+    * `BookingIndex`
+    * `SpotIndex`
+    * `ReviewIndex`
