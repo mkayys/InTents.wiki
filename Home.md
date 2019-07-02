@@ -5,5 +5,5 @@ Welcome to the InTents wiki!
 + [MVP List](MVP-List)
 + [Sample State](Sample-State)
 + [Schema](Schema)
-+ [Frontend Routes](Frontend-Route)
-+ [Backend Routes](Backend-Route)
++ [Frontend Routes](Frontend-Routes)
++ [Backend Routes](Backend-Routes)
