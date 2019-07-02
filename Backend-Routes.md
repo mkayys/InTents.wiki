@@ -21,3 +21,8 @@
 * `GET/api/bookings` - returns all bookings
 * `POST/api/bookings/:bookingId` - make a booking
 * `DELETE/api/bookings/:bookingId` - cancel a booking
+
+`reviews`
+* `GET/api/reviews` - returns all reviews
+* `POST/api/reviews/:reviewId` - create a review
+* `DELETE/api/reviews/:reviewId` - remove a review
