@@ -4,14 +4,22 @@
         users: {
             1: {
                 id: 1,
-                username: 'twinpeaks',
-                email: 'best_pod@aa.io'
+                first_name: 'Meg',
+                last_name: 'Benzel',
+                email: 'mben@hb.com'
             },
             2: {
                 id: 2,
-                username: 'mbenzel',
-                email: 'benzel@hb.com'
-            }
+                first_name: 'Selam',
+                last_name: 'Weldu',
+                email: 'swel@aa.io'
+            },
+            3: {
+                id: 3,
+                first_name: 'Kavya',
+                last_name: 'Kumar',
+                email: 'kkuma@aa.io'
+            },
         },
         spots: {
             7: {
@@ -46,6 +54,7 @@
                 checkInDate: 2019-03-04,
                 checkOutDate: 2019-03-10,
                 spotId: 12,
+                price: 80,
                 numGuests: 5
             },
             5: {
@@ -54,6 +63,7 @@
                 checkInDate: 2019-06-20,
                 checkOutDate: 2019-06-21,
                 spotId: 7,
+                price: 87,
                 numGuests: 2
             }
         },
@@ -62,23 +72,20 @@
                 id: 1,
                 guestId: 2,
                 bookingId: 2,
-                body: 'one of the worst experiences because the grounds were really muddy, hard to pitch a tent'
+                comment: 'one of the worst experiences because the grounds were really muddy, hard to pitch a tent'
             },
             3: {
                 id: 3,
                 guestId: 1,
                 bookingId: 5,
-                body: 'beautiful but plan on booking ahead of time because it gets busy; wish we could stay longer'
+                comment: 'beautiful but plan on booking ahead of time because it gets busy; wish we could stay longer'
             }
         }
-    },
-    ui: {
-        loaded: true
     },
     errors: {
         login: ['Incorrect username/password'],
         signup: ['username is already taken', 'password has to be at least 6 characters']
     },
-    session: { currentUserId: 3 }
+    session: { currentUserId: 1 }
 
 }
