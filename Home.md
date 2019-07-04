@@ -1,6 +1,6 @@
 Welcome to the InTents wiki!
 
-[InTents Live]()
+[InTents Live](http://in-tent.herokuapp.com/#/)
 
 + [MVP List](MVP-List)
 + [Schema](Schema)
