@@ -22,23 +22,21 @@
 | column name         | data type | details                        |
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, primary key          |
-| `location_name`     | string    | not null                       |
-| `address`           | string    | not null                       |
-| `city_name`         | string    | not null                       |
-| `zipcode`           | integer   | not null                       |
+| `name`              | string    | not null                       |
+| `nearby`            | string    | not null                       |
+| `host_id`           | integer   | not null, foreign key, indexed |
 | `about`             | text      | not null                       |
 | `price`             | float     | not null                       |
-| `host_id`           | integer   | not null, foreign key, indexed |
-| `availability`      | boolean   | not null, default: true        |
-| `longitude`         | float     |                                |
-| `latitude`          | float     |                                |
 | `max_guests`        | integer   | not null                       |
 | `check_in`          | string    | not null                       |
 | `check_out`         | string    | not null                       |
 | `cancellation`      | string    |                                |
 | `on_arrival`        | string    |                                |
 | `min_nights`        | integer   | not null                       |
+| `latitude`          | float     |                                |
+| `longitude`         | float     |                                |
 | `parking`           | boolean   | not null, default: false       |
+| `ADA access`        | boolean   | not null, default: false       |
 | `toilets`           | boolean   | not null, default: false       |
 | `pull_through_site` | boolean   | not null, default: false       |
 | `campfire`          | boolean   | not null, default: false       |
