@@ -7,8 +7,7 @@ InTents, a HipCamp clone, is an application that allows users to host and/or boo
 ### 2. New account creation, login, and guest/demo login (07/03/2018, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can only list spots and book booking when logged in.
-* Users can only leave reviews if they have visited a site.
+* Users can only list spots and book bookings when logged in.
 
 ### 3. Spots (07/05/2019, 3 days)
 * Users can list their property as a spot.
