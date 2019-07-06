@@ -36,7 +36,7 @@
 | `latitude`          | float     |                                |
 | `longitude`         | float     |                                |
 | `parking`           | boolean   | not null, default: false       |
-| `ADA access`        | boolean   | not null, default: false       |
+| `ada_access`        | boolean   | not null, default: false       |
 | `toilets`           | boolean   | not null, default: false       |
 | `pull_through_site` | boolean   | not null, default: false       |
 | `campfire`          | boolean   | not null, default: false       |
