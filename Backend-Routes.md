@@ -14,15 +14,15 @@
 
 #### `spots`
 * `GET/api/spots` - returns all spots
-* `GET/api/spots/:spotId` - returns a spot
-* `DELETE/api/spots/:spotId` - removes a spot
+* `GET/api/spots/:spot_id` - returns a spot
+* `DELETE/api/spots/:spot_id` - removes a spot
 
 #### `bookings`
 * `GET/api/bookings` - returns all bookings
-* `POST/api/bookings/:bookingId` - make a booking
-* `DELETE/api/bookings/:bookingId` - cancel a booking
+* `POST/api/bookings/:booking_id` - make a booking
+* `DELETE/api/bookings/:booking_id` - cancel a booking
 
 #### `reviews`
 * `GET/api/reviews` - returns all reviews
-* `POST/api/reviews/:reviewId` - create a review
-* `DELETE/api/reviews/:reviewId` - remove a review
+* `POST/api/reviews/:review_id` - create a review
+* `DELETE/api/reviews/:review_id` - remove a review
