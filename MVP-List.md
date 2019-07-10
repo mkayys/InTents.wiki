@@ -27,4 +27,4 @@ InTents, a HipCamp clone, is an application that allows users to host, book spot
 ### 6. Spots search (07/11/2019, 0.5 day)
 * Users can search by name of spots, or location.
 
-### 7. Production README (07/11/2018, 0.5 days)
+### 7. Production README (07/11/2018, 0.5 day)
