@@ -10,14 +10,14 @@ InTents, a HipCamp clone, is an application that allows users to host, book spot
 * Users can only list spots and book bookings when logged in.
 
 ### 3. Spots (07/05/2019, 3 days)
-* Users can list their property as a spot.
-* Logged in users can view, edit description for their spots, and upload pictures.
 * Users can leave reviews and ratings.
+* Everyone can view a spot's description and see reviews.
 * Everyone can view the spots without logging in.
 
 ### 4. Bookings (07/08/2019, 2 days)
 * Users can input check-in, check-out dates.
-* Users can cancel bookings
+* Users can create bookings.
+* Users can cancel bookings.
 
 ### 5. Spots search (07/10/2019, 1 day)
 * Users can search by name of spots, or location.
