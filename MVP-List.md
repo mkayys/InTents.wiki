@@ -24,5 +24,7 @@ InTents, a HipCamp clone, is an application that allows users to host, book spot
 
 ### 6. Reviews (07/11/2019, 0.5 days)
 * Users can post reviews.
+* Users can delete reviews.
+* Users can edit reviews.
 
 ### 7. Production README (07/11/2018, 0.5 days)
