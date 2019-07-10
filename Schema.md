@@ -49,7 +49,6 @@
 
 * `host_id` references `users`
 * index on `host_id`
-* `availability, default: true`
 * `belongs_to` user
 * `has_many` bookings
 * `has_many` reviews
@@ -62,8 +61,8 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `guest_id`      | integer   | not null, foreign key, indexed |
-| `check_in_date` | date      | not null                       |
-| `check_out_date`| date      | not null                       |
+| `check_in`      | date      | not null                       |
+| `check_out`     | date      | not null                       |
 | `spot_id`       | integer   | not null, foreign key, indexed |
 | `num_guests`    | integer   | not null                       |
 
